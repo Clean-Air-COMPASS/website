@@ -61,6 +61,24 @@ const events = defineCollection({
     }),
 });
 
+const publications = defineCollection({
+  loader: glob({ pattern: '*.md', base: 'src/content/publications' }),
+  schema: () =>
+    z.object({
+      title: z.string(),
+      location: z.string(),
+      url: z.url().optional()
+    }),
+});
+
+const publicationsIndex = defineCollection({
+  loader: glob({ pattern: ['publications_index.md'], base: 'src/content' }),
+  scheme: () =>
+    z.object({
+      title: z.string(),
+    })
+})
+
 const eventsIndex = defineCollection({
   loader: glob({ pattern: ['events_index.md'], base: 'src/content'}),
   schema: () =>
@@ -102,6 +120,8 @@ export const collections = {
   origin,
   eventsIndex,
   events,
+  publicationsIndex,
+  publications,
   participate,
   support,
   charter
