@@ -1,6 +1,7 @@
 ---
 title: CLEAN-Air Forum
 location: Nairobi, Kenya
-date: 15-17 July 2025
+start: 2025-07-15
+end: 2025-07-17
 url: https://www.airqo.net/clean-air-forum/about
 --- 

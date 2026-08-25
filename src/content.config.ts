@@ -56,7 +56,8 @@ const events = defineCollection({
     z.object({
       title: z.string(),
       location: z.string(),
-      date: z.string(),
+      start: z.coerce.date(),
+      end: z.coerce.date().optional(),
       url: z.url().optional()
     }),
 });
@@ -67,8 +68,11 @@ const publications = defineCollection({
     z.object({
       title: z.string(),
       location: z.string(),
-      url: z.url().optional()
-    }),
+      url:z.union([
+        z.url().optional(),
+        z.string().startsWith('/')
+    ])
+    })
 });
 
 const publicationsIndex = defineCollection({

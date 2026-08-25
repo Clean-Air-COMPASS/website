@@ -2,11 +2,9 @@
 title: How can I participate?
 ---
 
-COMPASS core partners held stakeholder workshops June-August 2025 in the following
-geographies and will hold workshops again in early 2026:
 
-* Africa
-* South/Southeast Asia
-* Central Asia
-* Latin America
-* North America
+Sign up for our newsletter: Email <a href="mailto:selkotbeid@nrdc.org">Sarah</a>
+
+Check out and contribute to the code: <a href="https://github.com/clean-air-compass/dms">https://github.com/clean-air-compass/dms</a>
+
+

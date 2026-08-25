@@ -1,5 +1,5 @@
 ---
 title: Webinars for air sensor companies
 location: Online
-date: Sept, 2025
+start: 2025-09-01
 ---

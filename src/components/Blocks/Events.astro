@@ -4,7 +4,20 @@ import { getCollection } from 'astro:content';
 
 import { getEntry, render } from 'astro:content';
 
-const events = await getCollection('events');
+
+const events = (await getCollection('events'))
+  .sort((a, b) => b.data.start.valueOf() - a.data.start.valueOf());
+
+function formatRange(start: Date, end?: Date) {
+  const opts = { timeZone: 'UTC' } as const;
+  const month = (d: Date) => d.toLocaleString('en-US', { month: 'long', ...opts });
+  const day = (d: Date) => d.toLocaleString('en-US', { day: 'numeric', ...opts });
+  const year = (d: Date) => d.toLocaleString('en-US', { year: 'numeric', ...opts });
+
+  if (!end) return `${day(start)} ${month(start)}, ${year(start)}`;
+  if (month(start) === month(end)) return `${day(start)}-${day(end)} ${month(end)}, ${year(end)}`;
+  return `${day(start)} ${month(start)} - ${day(end)} ${month(end)}, ${year(end)}`;
+}
 
 const entry = await getEntry('eventsIndex', 'events_index');
 if (!entry) {
@@ -18,11 +31,14 @@ const { Content } = await render(entry);
   <ul>
     {
       events.map((o) => {
-        const { title, location, date, url } = o.data;
+        const { title, location, url } = o.data;
         const label = url ? <a href={url}>{title}</a> : title;
         return (
           <li>
-            {label} - {location} {date}
+            {label} - {location}
+            <time datetime={o.data.start.toISOString()}>
+                {formatRange(o.data.start, o.data.end)}
+             </time>
           </li>
         );
       })

@@ -1,6 +1,7 @@
 ---
 title: European Geosphysical Union (EGU)
 location: Vienna, Austria
-date:  3-8 May, 2026
+start: 2026-05-03
+end: 2026-05-08
 url: https://www.egu26.eu/
 ---

@@ -1,6 +1,7 @@
 ---
 title: Better Air Quality (BAQ) Conference
 location: Bangkok, Thailand
-date: 11-13 March, 2026
+start: 2026-03-11
+end: 2026-03-13
 url: https://cleanairasia.org/baq
 ---
