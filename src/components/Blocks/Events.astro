@@ -1,7 +1,12 @@
 ---
 import Block from '@components/Block.astro';
 import { getCollection } from 'astro:content';
+import { Image } from 'astro:assets';
 
+import sebaEgu from '@assets/img/seba_egu.jpg';
+import tejadaAsic from '@assets/img/tejada_asic.jpg';
+import gerryCaf from '@assets/img/gerry_caf.jpg';
+import carloBaq from '@assets/img/carlo_baq.jpg'; 
 import { getEntry, render } from 'astro:content';
 
 
@@ -26,11 +31,25 @@ if (!entry) {
 const { Content } = await render(entry);
 ---
 
+
+
+<style>
+.images {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+}
+.images img {
+  width: 100%;
+  height: 250px;
+  object-fit: contain;
+}
+
+</style>
 <Block title={entry.data.title}>
   <Content />
   <ul>
-    {
-      events.map((o) => {
+      {      events.map((o) => {
         const { title, location, url } = o.data;
         const label = url ? <a href={url}>{title}</a> : title;
         return (
@@ -44,4 +63,10 @@ const { Content } = await render(entry);
       })
     }
   </ul>
+  <div class="images">
+    <Image width={300} src={sebaEgu} alt="Seba Diaz at EGU" />
+    <Image width={300} src={tejadaAsic} alt="Matt Tejada presenting as ASIC" />
+    <Image src={gerryCaf} alt="Gerry and Chris at Clean Air Forum" />
+    <Image src={carloBaq} alt="Carlo presenting a poster at BAQ" />
+  </div>
 </Block>
