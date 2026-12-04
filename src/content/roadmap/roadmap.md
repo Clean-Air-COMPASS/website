@@ -1,11 +1,25 @@
 ---
 title: Roadmap
 ---
-- Conduct stakeholder outreach: ongoing
-- Present at conferences and publish: ongoing 
-- Develop Systems Design Plan: September-October 2025 [see Plan [here](/System_Design_Plan_COMPASS_DMS_v1Final.pdf)]
-- Develop DMS prototype: November-December 2025
-- Pilot DMS prototype: January 2025-September 2026
-- Iterate prototype and develop documentation and training materials to support users: March 2026-November 2026
-- Fully launch open-source DMS: early 2027
-- Begin 2nd phase, focused on ensuring widespread uptake, supporting adoption, and maintaining and improving the DMS
+
+## 2025-2026
+
+- Conducted stakeholder outreach
+- Presented at conferences and publish
+- Developed and iterated the Systems Design Plan [see Plan [here](/System_Design_Plan_COMPASS_DMS_v1Final.pdf)]
+- Developed and iterated the DMS prototype, launched November 2026 on GitHub at [https://github.com/Clean-Air-COMPASS/dms](https://github.com/Clean-Air-COMPASS/dms)
+- Developed documentation and learning resources to support users
+- Communicated about the project via conferences and publications
+
+
+## 2027
+
+- Pilot the DMS prototype with an initial cohort of adoptees: Q1/Q2  
+- Launch stable beta-version of the DMS: by end of Q2  
+- Maintain and improve the DMS code: ongoing  
+- Build new features: ongoing  
+- Develop new documentation and learning resources as the DMS evolves: ongoing  
+- Support early adopters in deploying the DMS: ongoing  
+- Create a community platform/knowledge base for users to directly engage with each other: by end of Q2  
+- Make sure potential adoptees are aware of the DMS through targeted communications: ongoing  
+- Ensure equitable governance and long-term sustainability: ongoing
