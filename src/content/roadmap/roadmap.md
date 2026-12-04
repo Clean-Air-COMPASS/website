@@ -5,7 +5,7 @@ title: Roadmap
 ## 2025-2026
 
 - Conducted stakeholder outreach
-- Presented at conferences and publish
+- Presented at conferences and published articles
 - Developed and iterated the Systems Design Plan [see Plan [here](/System_Design_Plan_COMPASS_DMS_v1Final.pdf)]
 - Developed and iterated the DMS prototype, launched November 2026 on GitHub at [https://github.com/Clean-Air-COMPASS/dms](https://github.com/Clean-Air-COMPASS/dms)
 - Developed documentation and learning resources to support users
